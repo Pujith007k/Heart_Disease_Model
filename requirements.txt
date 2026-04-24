@@ -1,0 +1,8 @@
+FastAPI
+scikit-learn
+pandas
+numpy   
+Imbalanced-learn
+matplotlib
+
+
